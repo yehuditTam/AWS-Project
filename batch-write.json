@@ -1,0 +1,29 @@
+{
+  "Products": [
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "ELECTRONICS" }, "ProductId": { "S": "PROD-001" }, "Name": { "S": "Wireless Headphones" }, "Price": { "N": "79.99" }, "Brand": { "S": "Sony" }, "Stock": { "N": "120" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "ELECTRONICS" }, "ProductId": { "S": "PROD-002" }, "Name": { "S": "Bluetooth Speaker" }, "Price": { "N": "49.99" }, "Brand": { "S": "JBL" }, "Stock": { "N": "85" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "ELECTRONICS" }, "ProductId": { "S": "PROD-003" }, "Name": { "S": "USB-C Hub" }, "Price": { "N": "34.99" }, "Brand": { "S": "Anker" }, "Stock": { "N": "200" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "ELECTRONICS" }, "ProductId": { "S": "PROD-004" }, "Name": { "S": "4K Monitor" }, "Price": { "N": "399.99" }, "Brand": { "S": "LG" }, "Stock": { "N": "40" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "ELECTRONICS" }, "ProductId": { "S": "PROD-005" }, "Name": { "S": "Mechanical Keyboard" }, "Price": { "N": "129.99" }, "Brand": { "S": "Logitech" }, "Stock": { "N": "60" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "ELECTRONICS" }, "ProductId": { "S": "PROD-006" }, "Name": { "S": "Wireless Mouse" }, "Price": { "N": "59.99" }, "Brand": { "S": "Logitech" }, "Stock": { "N": "150" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "ELECTRONICS" }, "ProductId": { "S": "PROD-007" }, "Name": { "S": "Webcam HD 1080p" }, "Price": { "N": "89.99" }, "Brand": { "S": "Logitech" }, "Stock": { "N": "75" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "CLOTHING" }, "ProductId": { "S": "PROD-008" }, "Name": { "S": "Running Jacket" }, "Price": { "N": "89.99" }, "Brand": { "S": "Nike" }, "Stock": { "N": "50" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "CLOTHING" }, "ProductId": { "S": "PROD-009" }, "Name": { "S": "Sports Sneakers" }, "Price": { "N": "119.99" }, "Brand": { "S": "Adidas" }, "Stock": { "N": "90" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "CLOTHING" }, "ProductId": { "S": "PROD-010" }, "Name": { "S": "Yoga Pants" }, "Price": { "N": "54.99" }, "Brand": { "S": "Lululemon" }, "Stock": { "N": "110" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "CLOTHING" }, "ProductId": { "S": "PROD-011" }, "Name": { "S": "Hoodie Zip-Up" }, "Price": { "N": "69.99" }, "Brand": { "S": "Nike" }, "Stock": { "N": "80" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "CLOTHING" }, "ProductId": { "S": "PROD-012" }, "Name": { "S": "Denim Jeans" }, "Price": { "N": "79.99" }, "Brand": { "S": "Levi's" }, "Stock": { "N": "130" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "BOOKS" }, "ProductId": { "S": "PROD-013" }, "Name": { "S": "Clean Code" }, "Price": { "N": "39.99" }, "Brand": { "S": "Robert Martin" }, "Stock": { "N": "200" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "BOOKS" }, "ProductId": { "S": "PROD-014" }, "Name": { "S": "The Pragmatic Programmer" }, "Price": { "N": "44.99" }, "Brand": { "S": "Hunt & Thomas" }, "Stock": { "N": "150" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "BOOKS" }, "ProductId": { "S": "PROD-015" }, "Name": { "S": "AWS Certified Solutions Architect" }, "Price": { "N": "49.99" }, "Brand": { "S": "Ben Piper" }, "Stock": { "N": "95" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "HOME" }, "ProductId": { "S": "PROD-016" }, "Name": { "S": "Air Purifier" }, "Price": { "N": "149.99" }, "Brand": { "S": "Dyson" }, "Stock": { "N": "35" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "HOME" }, "ProductId": { "S": "PROD-017" }, "Name": { "S": "Coffee Maker" }, "Price": { "N": "89.99" }, "Brand": { "S": "Nespresso" }, "Stock": { "N": "60" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "HOME" }, "ProductId": { "S": "PROD-018" }, "Name": { "S": "Robot Vacuum" }, "Price": { "N": "299.99" }, "Brand": { "S": "iRobot" }, "Stock": { "N": "25" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "SPORTS" }, "ProductId": { "S": "PROD-019" }, "Name": { "S": "Yoga Mat" }, "Price": { "N": "29.99" }, "Brand": { "S": "Gaiam" }, "Stock": { "N": "180" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "SPORTS" }, "ProductId": { "S": "PROD-020" }, "Name": { "S": "Dumbbells Set 20kg" }, "Price": { "N": "79.99" }, "Brand": { "S": "Bowflex" }, "Stock": { "N": "45" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "SPORTS" }, "ProductId": { "S": "PROD-021" }, "Name": { "S": "Resistance Bands" }, "Price": { "N": "19.99" }, "Brand": { "S": "TheraBand" }, "Stock": { "N": "300" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "SPORTS" }, "ProductId": { "S": "PROD-022" }, "Name": { "S": "Jump Rope" }, "Price": { "N": "14.99" }, "Brand": { "S": "Crossrope" }, "Stock": { "N": "250" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "SPORTS" }, "ProductId": { "S": "PROD-023" }, "Name": { "S": "Water Bottle 1L" }, "Price": { "N": "24.99" }, "Brand": { "S": "Hydro Flask" }, "Stock": { "N": "400" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "BEAUTY" }, "ProductId": { "S": "PROD-024" }, "Name": { "S": "Face Moisturizer SPF50" }, "Price": { "N": "34.99" }, "Brand": { "S": "CeraVe" }, "Stock": { "N": "220" } } } },
+    { "PutRequest": { "Item": { "CategoryCode": { "S": "BEAUTY" }, "ProductId": { "S": "PROD-025" }, "Name": { "S": "Hair Dryer Pro" }, "Price": { "N": "199.99" }, "Brand": { "S": "Dyson" }, "Stock": { "N": "30" } } } }
+  ]
+}
